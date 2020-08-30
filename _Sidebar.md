@@ -1,4 +1,4 @@
-- Home
+- [Home](https://github.com/HappyNewEar/Dessert101/wiki)
 - Plans
   - 기획제안서
   - 화면기획서
