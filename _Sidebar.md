@@ -11,7 +11,7 @@
   - [커밋 스타일 가이드](https://github.com/HappyNewEar/Dessert101/wiki/04.-Git-Commit-Message-Style-Guide)
   - [이슈 템플릿](https://github.com/HappyNewEar/Dessert101/wiki/05.-Issue-Template)
   - [풀리퀘스트 템플릿](https://github.com/HappyNewEar/Dessert101/wiki/06.-PR-Template)
-  - [Scrum 템플릿](https://github.com/HappyNewEar/Dessert101/wiki/07.-Scrum-Template)
+  - [스크럼 템플릿](https://github.com/HappyNewEar/Dessert101/wiki/07.-Scrum-Template)
   - [wrap-up 템플릿](https://github.com/HappyNewEar/Dessert101/wiki/08.-Wrap-Up-Template)
 - Sprint Meeting Logs
   - 스프린트_1주차
