@@ -35,7 +35,7 @@
 
 #### General Meeting Logs
 
-- [기획회의_2020.08.29 1차]()
+- [기획회의_2020.08.29 1차](https://github.com/HappyNewEar/Dessert101/issues/1)
 
 - [기획회의_2020.08.30 2차]()
 
