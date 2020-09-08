@@ -41,7 +41,7 @@
 
   
 
-## Daily Scrum & Wrap-up
+## [Daily Scrum](https://github.com/bbzzkk/Dessert101/wiki/Daily-Scrum) & Wrap-up
 
 | date       | scrum     | wrap-up   |
 | ---------- | --------- | --------- |
