@@ -15,4 +15,5 @@
   - [wrap-up 템플릿](https://github.com/HappyNewEar/Dessert101/wiki/08.-Wrap-Up-Template)
 - Sprint Meeting Logs
   - 스프린트_1주차
-- Daily Scrum & Wrap-up
+- [Daily Scrum](https://github.com/bbzzkk/Dessert101/wiki/Daily-Scrum)
+- Wrap-up
